@@ -6,7 +6,7 @@ Code, features and results for the paper
 > **Visual SLAM 텔레메트리 기반 드리프트 위험도 예측을 위한 머신러닝 모델**
 > *Prediction of Drift Risk in Visual SLAM Using Runtime Telemetry*
 > Junhyun Nam, Wonse Jo — Incheon National University
-> Korean Artificial Intelligence Society conference, 2026 · **Excellent Group Research Award (우수그룹연구상)** · [PDF](paper/AIconf_drift_risk_telemetry.pdf)
+> The 7th Korea Artificial Intelligence Conference, Nov. 2026 · **Best Research Group Award** · [PDF](paper/AIconf_drift_risk_telemetry.pdf)
 
 <p align="center"><img src="figures/fig2_pipeline.png" width="720"/></p>
 
