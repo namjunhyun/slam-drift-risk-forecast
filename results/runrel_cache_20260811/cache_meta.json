@@ -1,0 +1,574 @@
+{
+ "built": "2026-08-11 11:24:02",
+ "blocks": "RZED",
+ "note": "블록을 마스킹 전 전체 시계열에서 계산 (배포 의미론)",
+ "base_feat_names": [
+  "Brightness",
+  "Contrast",
+  "Entropy",
+  "Laplacian",
+  "AvgMPDepth",
+  "VarMPDepth",
+  "PrePOOutlier",
+  "PrePOKeyMapLoss",
+  "Inlier",
+  "PostPOOutlier",
+  "PostPOKeyMapLoss",
+  "MatchedInlier",
+  "NumberKeyPoints",
+  "trans_mag",
+  "trans_mean",
+  "trans_std",
+  "rot_mag",
+  "rot_mean",
+  "rot_std",
+  "log_trans_over_rot",
+  "log_tr_ratio_mean",
+  "num_OptKF_BA",
+  "num_edges_BA"
+ ],
+ "imu_feat_names": [
+  "imu_w_mean_0p5",
+  "imu_w_std_0p5",
+  "imu_w_max_0p5",
+  "imu_a_dev_mean_0p5",
+  "imu_a_dev_std_0p5",
+  "imu_a_dev_max_0p5",
+  "imu_alpha_rms_0p5",
+  "imu_jerk_rms_0p5",
+  "imu_log_rot_trans_0p5",
+  "imu_wz_absmean_0p5",
+  "imu_w_mean_2p0",
+  "imu_w_std_2p0",
+  "imu_w_max_2p0",
+  "imu_a_dev_mean_2p0",
+  "imu_a_dev_std_2p0",
+  "imu_a_dev_max_2p0",
+  "imu_alpha_rms_2p0",
+  "imu_jerk_rms_2p0",
+  "imu_log_rot_trans_2p0",
+  "imu_wz_absmean_2p0",
+  "imu_log_w_burst",
+  "imu_log_a_burst"
+ ],
+ "n_base": {
+  "full": 23,
+  "imu": 45
+ },
+ "imu_attach": [
+  {
+   "seq": "MH_01_easy",
+   "rep": 1,
+   "status": "ok",
+   "n_ok": 3640,
+   "n_rows": 3658
+  },
+  {
+   "seq": "MH_01_easy",
+   "rep": 2,
+   "status": "ok",
+   "n_ok": 3646,
+   "n_rows": 3664
+  },
+  {
+   "seq": "MH_01_easy",
+   "rep": 3,
+   "status": "ok",
+   "n_ok": 3646,
+   "n_rows": 3664
+  },
+  {
+   "seq": "MH_02_easy",
+   "rep": 1,
+   "status": "ok",
+   "n_ok": 3004,
+   "n_rows": 3022
+  },
+  {
+   "seq": "MH_02_easy",
+   "rep": 2,
+   "status": "ok",
+   "n_ok": 3004,
+   "n_rows": 3022
+  },
+  {
+   "seq": "MH_02_easy",
+   "rep": 3,
+   "status": "ok",
+   "n_ok": 3004,
+   "n_rows": 3022
+  },
+  {
+   "seq": "MH_03_medium",
+   "rep": 1,
+   "status": "ok",
+   "n_ok": 2664,
+   "n_rows": 2683
+  },
+  {
+   "seq": "MH_03_medium",
+   "rep": 2,
+   "status": "ok",
+   "n_ok": 2664,
+   "n_rows": 2682
+  },
+  {
+   "seq": "MH_03_medium",
+   "rep": 3,
+   "status": "ok",
+   "n_ok": 2664,
+   "n_rows": 2682
+  },
+  {
+   "seq": "MH_04_difficult",
+   "rep": 1,
+   "status": "ok",
+   "n_ok": 1996,
+   "n_rows": 2016
+  },
+  {
+   "seq": "MH_04_difficult",
+   "rep": 2,
+   "status": "ok",
+   "n_ok": 1996,
+   "n_rows": 2015
+  },
+  {
+   "seq": "MH_04_difficult",
+   "rep": 3,
+   "status": "ok",
+   "n_ok": 1996,
+   "n_rows": 2015
+  },
+  {
+   "seq": "MH_05_difficult",
+   "rep": 1,
+   "status": "ok",
+   "n_ok": 2236,
+   "n_rows": 2256
+  },
+  {
+   "seq": "MH_05_difficult",
+   "rep": 2,
+   "status": "ok",
+   "n_ok": 2236,
+   "n_rows": 2255
+  },
+  {
+   "seq": "MH_05_difficult",
+   "rep": 3,
+   "status": "ok",
+   "n_ok": 2236,
+   "n_rows": 2255
+  },
+  {
+   "seq": "V1_01_easy",
+   "rep": 1,
+   "status": "ok",
+   "n_ok": 2875,
+   "n_rows": 2894
+  },
+  {
+   "seq": "V1_01_easy",
+   "rep": 2,
+   "status": "ok",
+   "n_ok": 2875,
+   "n_rows": 2894
+  },
+  {
+   "seq": "V1_01_easy",
+   "rep": 3,
+   "status": "ok",
+   "n_ok": 2875,
+   "n_rows": 2894
+  },
+  {
+   "seq": "V1_02_medium",
+   "rep": 1,
+   "status": "ok",
+   "n_ok": 1674,
+   "n_rows": 1692
+  },
+  {
+   "seq": "V1_02_medium",
+   "rep": 2,
+   "status": "ok",
+   "n_ok": 1674,
+   "n_rows": 1692
+  },
+  {
+   "seq": "V1_02_medium",
+   "rep": 3,
+   "status": "ok",
+   "n_ok": 1674,
+   "n_rows": 1692
+  },
+  {
+   "seq": "V1_03_difficult",
+   "rep": 1,
+   "status": "ok",
+   "n_ok": 2067,
+   "n_rows": 2085
+  },
+  {
+   "seq": "V1_03_difficult",
+   "rep": 2,
+   "status": "ok",
+   "n_ok": 2106,
+   "n_rows": 2124
+  },
+  {
+   "seq": "V1_03_difficult",
+   "rep": 3,
+   "status": "ok",
+   "n_ok": 2005,
+   "n_rows": 2023
+  },
+  {
+   "seq": "V2_01_easy",
+   "rep": 1,
+   "status": "ok",
+   "n_ok": 2070,
+   "n_rows": 2089
+  },
+  {
+   "seq": "V2_01_easy",
+   "rep": 2,
+   "status": "ok",
+   "n_ok": 2137,
+   "n_rows": 2156
+  },
+  {
+   "seq": "V2_01_easy",
+   "rep": 3,
+   "status": "ok",
+   "n_ok": 2137,
+   "n_rows": 2156
+  },
+  {
+   "seq": "V2_02_medium",
+   "rep": 1,
+   "status": "ok",
+   "n_ok": 2312,
+   "n_rows": 2331
+  },
+  {
+   "seq": "V2_02_medium",
+   "rep": 2,
+   "status": "ok",
+   "n_ok": 2312,
+   "n_rows": 2331
+  },
+  {
+   "seq": "V2_02_medium",
+   "rep": 3,
+   "status": "ok",
+   "n_ok": 2312,
+   "n_rows": 2331
+  },
+  {
+   "seq": "V2_03_difficult",
+   "rep": 1,
+   "status": "ok",
+   "n_ok": 1759,
+   "n_rows": 1779
+  },
+  {
+   "seq": "V2_03_difficult",
+   "rep": 2,
+   "status": "ok",
+   "n_ok": 1754,
+   "n_rows": 1773
+  },
+  {
+   "seq": "V2_03_difficult",
+   "rep": 3,
+   "status": "ok",
+   "n_ok": 1713,
+   "n_rows": 1732
+  },
+  {
+   "seq": "corridor1",
+   "rep": 1,
+   "status": "ok",
+   "n_ok": 5954,
+   "n_rows": 5973
+  },
+  {
+   "seq": "corridor1",
+   "rep": 2,
+   "status": "ok",
+   "n_ok": 5954,
+   "n_rows": 5973
+  },
+  {
+   "seq": "corridor1",
+   "rep": 3,
+   "status": "ok",
+   "n_ok": 5954,
+   "n_rows": 5973
+  },
+  {
+   "seq": "corridor2",
+   "rep": 1,
+   "status": "ok",
+   "n_ok": 6736,
+   "n_rows": 6755
+  },
+  {
+   "seq": "corridor2",
+   "rep": 2,
+   "status": "ok",
+   "n_ok": 6736,
+   "n_rows": 6755
+  },
+  {
+   "seq": "corridor2",
+   "rep": 3,
+   "status": "ok",
+   "n_ok": 6736,
+   "n_rows": 6755
+  },
+  {
+   "seq": "corridor3",
+   "rep": 1,
+   "status": "ok",
+   "n_ok": 5765,
+   "n_rows": 5785
+  },
+  {
+   "seq": "corridor3",
+   "rep": 2,
+   "status": "ok",
+   "n_ok": 5765,
+   "n_rows": 5785
+  },
+  {
+   "seq": "corridor3",
+   "rep": 3,
+   "status": "ok",
+   "n_ok": 5765,
+   "n_rows": 5785
+  },
+  {
+   "seq": "corridor4",
+   "rep": 1,
+   "status": "ok",
+   "n_ok": 1891,
+   "n_rows": 1910
+  },
+  {
+   "seq": "corridor4",
+   "rep": 2,
+   "status": "ok",
+   "n_ok": 1891,
+   "n_rows": 1909
+  },
+  {
+   "seq": "corridor4",
+   "rep": 3,
+   "status": "ok",
+   "n_ok": 1891,
+   "n_rows": 1910
+  },
+  {
+   "seq": "corridor5",
+   "rep": 1,
+   "status": "ok",
+   "n_ok": 5878,
+   "n_rows": 5897
+  },
+  {
+   "seq": "corridor5",
+   "rep": 2,
+   "status": "ok",
+   "n_ok": 5878,
+   "n_rows": 5897
+  },
+  {
+   "seq": "corridor5",
+   "rep": 3,
+   "status": "ok",
+   "n_ok": 5878,
+   "n_rows": 5898
+  },
+  {
+   "seq": "magistrale1",
+   "rep": 1,
+   "status": "ok",
+   "n_ok": 15411,
+   "n_rows": 15430
+  },
+  {
+   "seq": "magistrale1",
+   "rep": 2,
+   "status": "ok",
+   "n_ok": 15411,
+   "n_rows": 15430
+  },
+  {
+   "seq": "magistrale1",
+   "rep": 3,
+   "status": "ok",
+   "n_ok": 15411,
+   "n_rows": 15430
+  },
+  {
+   "seq": "magistrale2",
+   "rep": 1,
+   "status": "ok",
+   "n_ok": 10774,
+   "n_rows": 10794
+  },
+  {
+   "seq": "magistrale2",
+   "rep": 2,
+   "status": "ok",
+   "n_ok": 10712,
+   "n_rows": 10731
+  },
+  {
+   "seq": "magistrale2",
+   "rep": 3,
+   "status": "ok",
+   "n_ok": 10712,
+   "n_rows": 10731
+  },
+  {
+   "seq": "00",
+   "rep": 1,
+   "status": "no_imu",
+   "n_ok": 0,
+   "n_rows": 4533
+  },
+  {
+   "seq": "00",
+   "rep": 2,
+   "status": "no_imu",
+   "n_ok": 0,
+   "n_rows": 4533
+  },
+  {
+   "seq": "00",
+   "rep": 3,
+   "status": "no_imu",
+   "n_ok": 0,
+   "n_rows": 4532
+  },
+  {
+   "seq": "02",
+   "rep": 1,
+   "status": "no_imu",
+   "n_ok": 0,
+   "n_rows": 4652
+  },
+  {
+   "seq": "02",
+   "rep": 2,
+   "status": "no_imu",
+   "n_ok": 0,
+   "n_rows": 4653
+  },
+  {
+   "seq": "02",
+   "rep": 3,
+   "status": "no_imu",
+   "n_ok": 0,
+   "n_rows": 4653
+  },
+  {
+   "seq": "05",
+   "rep": 1,
+   "status": "no_imu",
+   "n_ok": 0,
+   "n_rows": 2752
+  },
+  {
+   "seq": "05",
+   "rep": 2,
+   "status": "no_imu",
+   "n_ok": 0,
+   "n_rows": 2752
+  },
+  {
+   "seq": "05",
+   "rep": 3,
+   "status": "no_imu",
+   "n_ok": 0,
+   "n_rows": 2752
+  },
+  {
+   "seq": "07",
+   "rep": 1,
+   "status": "no_imu",
+   "n_ok": 0,
+   "n_rows": 1093
+  },
+  {
+   "seq": "07",
+   "rep": 2,
+   "status": "no_imu",
+   "n_ok": 0,
+   "n_rows": 1092
+  },
+  {
+   "seq": "07",
+   "rep": 3,
+   "status": "no_imu",
+   "n_ok": 0,
+   "n_rows": 1092
+  },
+  {
+   "seq": "09",
+   "rep": 1,
+   "status": "no_imu",
+   "n_ok": 0,
+   "n_rows": 1582
+  },
+  {
+   "seq": "09",
+   "rep": 2,
+   "status": "no_imu",
+   "n_ok": 0,
+   "n_rows": 1582
+  },
+  {
+   "seq": "09",
+   "rep": 3,
+   "status": "no_imu",
+   "n_ok": 0,
+   "n_rows": 1582
+  }
+ ],
+ "caches": {
+  "full_h1p0": {
+   "n_samples": 145479,
+   "n_cols": 92,
+   "n_base": 23,
+   "n_runs": 69,
+   "n_seqs": 23
+  },
+  "full_h0p0": {
+   "n_samples": 147270,
+   "n_cols": 92,
+   "n_base": 23,
+   "n_runs": 69,
+   "n_seqs": 23
+  },
+  "imu_h1p0": {
+   "n_samples": 101683,
+   "n_cols": 180,
+   "n_base": 45,
+   "n_runs": 54,
+   "n_seqs": 18
+  },
+  "imu_h0p0": {
+   "n_samples": 103324,
+   "n_cols": 180,
+   "n_base": 45,
+   "n_runs": 54,
+   "n_seqs": 18
+  }
+ },
+ "hardcheck": "cache_full_h1p0 의 R 블록 == imu_forecast_20260811/cache_full_h1p0 (원소단위)"
+}
